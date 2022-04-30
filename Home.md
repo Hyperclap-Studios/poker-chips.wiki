@@ -1,6 +1,2 @@
-# Welcome to the poker-chips wiki!
-
-## Poker Hands
-![poker hands](https://www.onlinepoker.de/images/hand-rankings/hand-rankings.jpg)
-
-
+# Poker Hand
+![poker hand](https://www.onlinepoker.de/images/hand-rankings/hand-rankings.jpg)
